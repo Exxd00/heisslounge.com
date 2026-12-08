@@ -26,10 +26,10 @@ export default function ImpressumPage() {
         <div className="w-24 h-0.5 bg-amber-600 mx-auto mb-12" />
 
         <div className="space-y-8 text-gray-300 leading-relaxed">
-          {/* Angaben gemäß § 5 TMG */}
+          {/* Anbieterangaben */}
           <section className="bg-zinc-900/50 rounded-lg p-6 border border-amber-900/20">
             <h2 className="text-2xl text-amber-500 mb-4 font-light">
-              Angaben gemäß § 5 TMG
+              Angaben gemäß § 5 DDG
             </h2>
             <div className="space-y-2">
               <p className="text-xl text-white">Heiß Lounge</p>
@@ -74,19 +74,7 @@ export default function ImpressumPage() {
             <h2 className="text-2xl text-amber-500 mb-4 font-light">
               Streitschlichtung
             </h2>
-            <p className="mb-4">
-              Die Europäische Kommission stellt eine Plattform zur
-              Online-Streitbeilegung (OS) bereit:
-            </p>
-            <a
-              href="https://ec.europa.eu/consumers/odr"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-amber-500 hover:text-amber-400 underline"
-            >
-              https://ec.europa.eu/consumers/odr
-            </a>
-            <p className="mt-4 text-sm text-gray-400">
+            <p className="text-sm text-gray-400">
               Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren
               vor einer Verbraucherschlichtungsstelle teilzunehmen.
             </p>
@@ -100,10 +88,8 @@ export default function ImpressumPage() {
 
             <h3 className="text-lg text-amber-400 mb-2 mt-4">Haftung für Inhalte</h3>
             <p className="text-sm">
-              Als Diensteanbieter sind wir gemäß § 7 Abs.1 TMG für eigene Inhalte
-              auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach
-              §§ 8 bis 10 TMG sind wir als Diensteanbieter jedoch nicht verpflichtet,
-              übermittelte oder gespeicherte fremde Informationen zu überwachen.
+              Als Diensteanbieter sind wir für eigene Inhalte auf diesen Seiten
+              nach den allgemeinen Gesetzen verantwortlich.
             </p>
 
             <h3 className="text-lg text-amber-400 mb-2 mt-4">Haftung für Links</h3>

@@ -47,10 +47,10 @@ export default function DatenschutzPage() {
             </h2>
             <div className="space-y-2 text-sm">
               <p className="text-white text-base">Heiß Lounge</p>
-              <p>[Straße und Hausnummer]</p>
-              <p>90XXX Nürnberg</p>
+              <p>Ludwigstraße 55</p>
+              <p>90402 Nürnberg</p>
               <p>Deutschland</p>
-              <p className="mt-4">Telefon: [Telefonnummer]</p>
+              <p className="mt-4">Telefon: 017623296860</p>
               <p>E-Mail: datenschutz@heiss-lounge.de</p>
             </div>
           </section>
